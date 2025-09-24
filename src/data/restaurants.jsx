@@ -17,7 +17,7 @@ const restaurants = [
     deliveryTime: "25 min",
     price: "₹220",
     description: "Authentic spicy Indian curry served with rice/naan.",
-    image: "../public/images/curry.jpeg",
+    image: "../images/curry.jpeg",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const restaurants = [
     deliveryTime: "40 min",
     price: "₹600",
     description: "Fresh salmon sushi rolls with wasabi and soy sauce.",
-    image: "../public/images/sushi.jpeg",
+    image: "../images/sushi.jpeg",
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ const restaurants = [
     deliveryTime: "20 min",
     price: "₹180",
     description: "Juicy beef burger with cheese, lettuce, and fries.",
-    image: "../public/images/burger.jpeg",
+    image: "../images/burger.jpeg",
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const restaurants = [
     deliveryTime: "35 min",
     price: "₹250",
     description: "Crispy tacos with chicken, cheese, and salsa.",
-    image: "../public/images/taco.jpeg",
+    image: "../images/taco.jpeg",
   },
   {
     id: 6,
@@ -57,7 +57,7 @@ const restaurants = [
     deliveryTime: "30 min",
     price: "₹300",
     description: "Spicy schezwan noodles with wok-tossed veggies.",
-    image: "../public/images/dragon wok.jpeg",
+    image: "../images/dragon wok.jpeg",
   },
   {
     id: 7,
@@ -67,7 +67,7 @@ const restaurants = [
     deliveryTime: "28 min",
     price: "₹280",
     description: "Hyderabadi biryani with rich flavors and spices.",
-    image: "../public/images/biryani.jpeg",
+    image: "../images/biryani.jpeg",
   },
   {
     id: 8,
@@ -77,7 +77,7 @@ const restaurants = [
     deliveryTime: "22 min",
     price: "₹270",
     description: "Creamy Alfredo pasta with garlic bread.",
-    image: "../public/images/pasta.jpeg",
+    image: "../images/pasta.jpeg",
   },
   {
     id: 9,
@@ -87,7 +87,7 @@ const restaurants = [
     deliveryTime: "32 min",
     price: "₹200",
     description: "Tender chicken shawarma wraps with garlic dip.",
-    image: "../public/images/shwarma.jpeg",
+    image: "../images/shwarma.jpeg",
   },
   {
     id: 10,
@@ -97,7 +97,7 @@ const restaurants = [
     deliveryTime: "18 min",
     price: "₹150",
     description: "Fresh veggie salad with organic dressing.",
-    image: "../public/images/veggie.jpeg",
+    image: "../images/veggie.jpeg",
   },
   {
     id: 11,
@@ -107,7 +107,7 @@ const restaurants = [
     deliveryTime: "38 min",
     price: "₹700",
     description: "Grilled prawns with lemon butter sauce.",
-    image: "../public/images/seafood.jpeg",
+    image: "../images/seafood.jpeg",
   },
   {
     id: 12,
@@ -117,7 +117,7 @@ const restaurants = [
     deliveryTime: "15 min",
     price: "₹120",
     description: "Chocolate lava cake with ice cream.",
-    image: "../public/images/dessert.jpeg",
+    image: "../images/dessert.jpeg",
   },
   {
     id: 13,
@@ -127,7 +127,7 @@ const restaurants = [
     deliveryTime: "33 min",
     price: "₹800",
     description: "Tenderloin steak cooked to perfection.",
-    image: "../public/images/steak.jpeg",
+    image: "../images/steak.jpeg",
   },
   {
     id: 14,
@@ -137,7 +137,7 @@ const restaurants = [
     deliveryTime: "27 min",
     price: "₹260",
     description: "Hakka noodles with Asian spices.",
-    image: "../public/images/noodles.jpeg",
+    image: "../images/noodles.jpeg",
   },
   {
     id: 15,
@@ -147,7 +147,7 @@ const restaurants = [
     deliveryTime: "12 min",
     price: "₹100",
     description: "Hot cappuccino with chocolate muffin.",
-    image: "../public/images/coffee.jpeg",
+    image: "../images/coffee.jpeg",
   },
 ];
 
