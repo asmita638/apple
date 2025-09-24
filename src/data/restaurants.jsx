@@ -7,7 +7,7 @@ const restaurants = [
     deliveryTime: "30 min",
     price: "₹350",
     description: "Cheesy Margherita Pizza with fresh basil and tomato sauce.",
-    image: "../public/images/pizza.jpeg",
+    image: "../images/pizza.jpeg",
   },
   {
     id: 2,
